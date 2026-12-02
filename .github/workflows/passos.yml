@@ -41,4 +41,4 @@ jobs:
     
       - name: Pode falhar
         continue-on-error: true       # o job não falha se este step falhar
-        run: ./script-opcional.sh
+        run: ./script-opcional.sh ${{ steps.tag.outputs.valor }} hello
